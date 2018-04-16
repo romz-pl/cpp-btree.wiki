@@ -56,7 +56,15 @@ struct MyStringComparer : public btree_key_compare_to_tag
 };
 ```
 
-The user-provided compare function should return `< 0` if a is less than b, `0` if a is equal to b, and `> 0` if a is greater than b. C++ B-tree automatically configures the use of 3-way compare for std::string keys.
+The user-provided compare function should:
+
+* return less than `0` if `a` is less than `b`,
+
+* return `0` if `a` is equal to `b`, 
+
+* and return greater than `0` if `a` is greater than `b`. 
+
+C++ B-tree automatically configures the use of 3-way compare for std::string keys.
 
 
 ## Biased insertion and deletion
