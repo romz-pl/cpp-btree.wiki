@@ -22,7 +22,5 @@ namespace btree {
 
 * [Biased insertion and deletion](https://github.com/romz-pl/cpp-btree/wiki/Biased-insertion-and-deletion)
 
-
-
-[More information...](https://code.google.com/archive/p/cpp-btree/wikis/UsageInstructions.wiki)
+* [More information...](https://code.google.com/archive/p/cpp-btree/wikis/UsageInstructions.wiki)
 
