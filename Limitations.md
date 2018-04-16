@@ -1,5 +1,3 @@
-## Limitations
-
 As described below, there are a few limitations of the C++ B-tree. 
 
 * Insertions into and deletions from B-tree containers **invalidate** existing iterators. See the discussion of "safe maps" and "safe sets", below. 
