@@ -1,5 +1,3 @@
-## Intra-node search
-
 When searching a B-tree container, within each node in the tree there are several approaches taken based on the kind of key and the type of compare function provided.
 
 For integer and floating point keys, we choose **linear search** through the array of keys. Typically, this is faster than binary search due to CPU branch-prediction. For other types of key, we use **binary search** within each node, as you might expect.
