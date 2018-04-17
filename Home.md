@@ -9,6 +9,7 @@ The C++ B-tree containers are not without drawbacks, however. Unlike the standar
 
 * [Description](https://github.com/romz-pl/cpp-btree/wiki/Description)
 * [Limitations](https://github.com/romz-pl/cpp-btree/wiki/Limitations)
+* [Caveats](https://github.com/romz-pl/cpp-btree/wiki/Caveats)
 * [Safe B-Tree maps and sets](https://github.com/romz-pl/cpp-btree/wiki/Safe-b-tree-maps-and-sets)
 * [Intra-node search](https://github.com/romz-pl/cpp-btree/wiki/Intra-node-search)
 * [Biased insertion and deletion](https://github.com/romz-pl/cpp-btree/wiki/Biased-insertion-and-deletion)
